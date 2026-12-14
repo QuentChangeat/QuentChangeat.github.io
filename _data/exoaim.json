@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "kind": "Paper",
+      "title": "Emission Spectroscopy of KELT-2A b with Gemini-North/IGRINS-2: Hints of a Stellar C/O Ratio and Substellar Metallicity",
+      "url": "https://exoaim.com/publication/hayashi2026_kelt2a/",
+      "date": "2026-12-01"
+    },
     {
       "kind": "News",
       "title": "TauREx4: eScience grant for the next generation of our retrieval code",
@@ -30,12 +36,6 @@
       "title": "A JWST Transit of a Jupiter Analog. II. A Search for Exomoons",
       "url": "https://exoaim.com/publication/kipping2026_transit/",
       "date": "2026-08-01"
-    },
-    {
-      "kind": "News",
-      "title": "sub-Neptunes are like Karakara senbei, observing their interiors is challenging!",
-      "url": "https://exoaim.com/post/2026_07_25_ito_meltyq/",
-      "date": "2026-07-25"
     }
   ]
 }
